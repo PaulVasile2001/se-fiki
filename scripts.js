@@ -43,4 +43,9 @@ loadTranscript(
 loadTranscript(
     "interviews/Transcript%20Interviu%20Tudor%20M4.txt",
     document.getElementById("tudor-transcript-m4")
-)
+);
+
+loadTranscript(
+    "interviews/Transcript%20Interviu%20Victor%20M4.txt",
+    document.getElementById("victor-transcript-m4")
+);
