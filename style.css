@@ -1275,3 +1275,115 @@ white-space:nowrap}
 #m4-ux ul li strong {
   color: #304c32;
 }
+
+.m6-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+}
+
+.m6-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+  font-size: .94rem;
+}
+
+.m6-table th, .m6-table td {
+  padding: .85rem .9rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(30, 45, 35, .12);
+  vertical-align: top;
+}
+
+.m6-table th {
+  color: #526457;
+  font-size: .76rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  background: rgba(110, 145, 112, .09);
+}
+
+.m6-table td strong {
+  color: #263d2d;
+}
+
+.m6-note {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border-left: 3px solid #8da98b;
+  background: rgba(141, 169, 139, .11);
+  border-radius: 0 .65rem .65rem 0;
+}
+
+.m6-competitors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.m6-competitor {
+  padding: 1.1rem;
+  border: 1px solid rgba(30, 45, 35, .12);
+  border-radius: 1rem;
+  background: rgba(255,255,255,.55);
+}
+
+.m6-competitor h4 {
+  margin: 0 0 .45rem;
+}
+
+.m6-competitor p {
+  margin: .35rem 0;
+}
+
+.m6-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: .85rem;
+  margin: 1.25rem 0;
+}
+
+.m6-kpi {
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(141, 169, 139, .13);
+}
+
+.m6-kpi strong {
+  display: block;
+  font-size: 1.55rem;
+  color: #263d2d;
+}
+
+.m6-kpi span {
+  display: block;
+  margin-top: .25rem;
+  color: #647267;
+  font-size: .82rem;
+}
+
+.m6-equation {
+  padding: .8rem 1rem;
+  margin: .8rem 0;
+  border-radius: .7rem;
+  background: rgba(30, 45, 35, .055);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-wrap: anywhere;
+}
+
+.m6-source-list li {
+  margin: .45rem 0;
+  overflow-wrap: anywhere;
+}
+
+.m6-small {
+  font-size: .86rem;
+  color: #68756b;
+}
+
+@media (max-width: 640px) {
+  .m6-table { font-size: .85rem; }
+  .m6-table th, .m6-table td { padding: .65rem; }
+}
