@@ -2,7 +2,7 @@ async function loadTranscript(filePath, transcriptList) {
   if (!transcriptList) return;
 
   try {
-    const response = await fetch(filePath);
+    const response = await fetch(`${filePath}?v=20261219`, { cache: "no-store" });
     if (!response.ok) throw new Error("Transcript could not be loaded.");
 
     const transcript = await response.text();
